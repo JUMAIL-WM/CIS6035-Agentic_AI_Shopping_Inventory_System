@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agentic AI Shopping Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app">
+        <header class="header">
+            <div class="logo">AI</div>
+            <div>
+                <h2>Smart Shopping Assistant</h2>
+                <p>Agentic AI Product & Inventory Assistant</p>
+            </div>
+            <span class="status">● Online</span>
+        </header>
+
+        <main class="chat-container">
+            <div id="chatMessages" class="chat-messages">
+                <div class="message bot">
+                    <div class="bubble">
+                        Hello! 👋 Welcome to Smart Shopping Assistant.
+                        <br><br>
+                        I can help you search products, check stock,
+                        compare products and find recommendations.
+                        <br><br>
+                        What are you looking for today?
+                    </div>
+                </div>
+            </div>
+
+            <div class="suggestions">
+                <button onclick="sendSuggestion('Suggest a laptop under 150000')">
+                    Laptop under Rs. 150,000
+                </button>
+                <button onclick="sendSuggestion('Show available mobile phones')">
+                    Available mobiles
+                </button>
+                <button onclick="sendSuggestion('Compare product 1 and product 3')">
+                    Compare products
+                </button>
+            </div>
+
+            <form id="chatForm" class="chat-form">
+                <input
+                    type="text"
+                    id="messageInput"
+                    placeholder="Ask me about products..."
+                    autocomplete="off"
+                    required
+                >
+                <button type="submit" id="sendButton">Send</button>
+            </form>
+
+            <p class="footer-note">
+                Powered by Agentic AI · Ollama · MySQL
+            </p>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
